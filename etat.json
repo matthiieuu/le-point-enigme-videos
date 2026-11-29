@@ -1,6 +1,6 @@
 {
-  "derniere_enigme_publiee": 36,
-  "date_derniere_publication": "2026-11-26",
+  "derniere_enigme_publiee": 37,
+  "date_derniere_publication": "2026-11-29",
   "historique": [
     {
       "numero": 1,
@@ -333,7 +333,7 @@
     {
       "numero": 37,
       "titre": "Le trou du cachot",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "heure": "10:00 Europe/Paris",
       "canal": "Metricool",
       "test": "T37",
@@ -342,7 +342,7 @@
         "uuid": "4034731843272984897",
         "erreur": "You have reached your Metricool account limit."
       },
-      "note": "Non publiée le 27/11 (limite du compte Metricool) ; reprogrammée telle quelle le 28/11 10:00.",
+      "note": "3e tentative après 2 refus « account limit » ; uuid -1754225235451426008 ; vérifier le statut avant de produire #38",
       "statut": "ERROR x2 (limite du compte Metricool)"
     }
   ],
