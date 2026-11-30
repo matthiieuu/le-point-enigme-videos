@@ -1,6 +1,6 @@
 {
-  "derniere_enigme_publiee": 37,
-  "date_derniere_publication": "2026-11-29",
+  "derniere_enigme_publiee": 36,
+  "date_derniere_publication": "2026-11-26",
   "historique": [
     {
       "numero": 1,
@@ -343,8 +343,13 @@
         "erreur": "You have reached your Metricool account limit."
       },
       "note": "3e tentative après 2 refus « account limit » ; uuid -1754225235451426008 ; vérifier le statut avant de produire #38",
-      "statut": "ERROR x2 (limite du compte Metricool)"
+      "statut": "ERROR x3 (limite du compte Metricool) — non publiée",
+      "echecs": [
+        "4034731843272984897",
+        "8925933766291899488",
+        "-1754225235451426008"
+      ]
     }
   ],
-  "note_blocage": "28/11 : #37 refusée 2 fois par Metricool (27/11 et 28/11 10:00) : 'You have reached your Metricool account limit.' Vidéo #37 prête (commit 00a6c51, media static.metricool.com/planner/202611/7473235-file-6536601942762372735.mp4). Prochaine exécution : re-tenter #37 (pas #38) une seule fois ; si la limite persiste, ne rien programmer et prévenir Matthieu."
+  "note_blocage": "30/11 : #37 refusée 3 fois par Metricool (27, 28 et 29/11 10:00) : 'You have reached your Metricool account limit.' Vidéo #37 prête (media static.metricool.com/planner/202611/7473235-file-6536601942762372735.mp4). Ne rien programmer le 30/11. Le 01/12 (remise à zéro mensuelle probable) : re-tenter #37 telle quelle UNE fois ; si elle est acceptée/publiée, reprendre #38 le lendemain."
 }
