@@ -1,6 +1,6 @@
 {
-  "derniere_enigme_publiee": 36,
-  "date_derniere_publication": "2026-11-26",
+  "derniere_enigme_publiee": 37,
+  "date_derniere_publication": "2026-12-01",
   "historique": [
     {
       "numero": 1,
@@ -333,17 +333,17 @@
     {
       "numero": 37,
       "titre": "Le trou du cachot",
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "heure": "10:00 Europe/Paris",
       "canal": "Metricool",
       "test": "T37",
-      "metricool_uuid": "8925933766291899488",
+      "metricool_uuid": "-3572077849960430395",
       "echec_27_11": {
         "uuid": "4034731843272984897",
         "erreur": "You have reached your Metricool account limit."
       },
-      "note": "3e tentative après 2 refus « account limit » ; uuid -1754225235451426008 ; vérifier le statut avant de produire #38",
-      "statut": "ERROR x3 (limite du compte Metricool) — non publiée",
+      "note": "si ERROR encore le 02/12 : ramener à 36 et attendre que Matthieu lève la limite",
+      "statut": "4e tentative le 01/12 à 10:00 (PENDING) après 3 refus « account limit » ; vérifier qu'elle est PUBLISHED avant de produire #38",
       "echecs": [
         "4034731843272984897",
         "8925933766291899488",
@@ -351,5 +351,5 @@
       ]
     }
   ],
-  "note_blocage": "30/11 : #37 refusée 3 fois par Metricool (27, 28 et 29/11 10:00) : 'You have reached your Metricool account limit.' Vidéo #37 prête (media static.metricool.com/planner/202611/7473235-file-6536601942762372735.mp4). Ne rien programmer le 30/11. Le 01/12 (remise à zéro mensuelle probable) : re-tenter #37 telle quelle UNE fois ; si elle est acceptée/publiée, reprendre #38 le lendemain."
+  "note_blocage": "01/12 : #37 re-tentée une fois (uuid -3572077849960430395, 10:00). Le 02/12 : si PUBLISHED → #38 + réponse #37 (0 m³) ; si ERROR → ramener à 36, ne plus re-tenter tant que Matthieu n'a pas levé la limite Metricool."
 }
