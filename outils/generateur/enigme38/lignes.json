@@ -1,0 +1,10 @@
+[
+["narr", "Trouve les deux pièces, et il est libre !"],
+["narr", "Le gardien cache deux pièces."],
+["narr", "Ensemble, elles font trente centimes."],
+["gardien", "Et l'une n'est pas une pièce de dix !"],
+[["prisonnier", "Impossible !"], ["gardien", "Ha ha ! Tu es sûr ?"]],
+["narr", "Impossible, vingt plus dix, ou quinze plus quinze ?"],
+["narr", "Écris ta réponse en commentaire !"],
+["narr", "Hier : zéro ! Un trou, c'est vide !"]
+]
