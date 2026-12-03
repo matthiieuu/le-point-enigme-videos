@@ -144,7 +144,7 @@ Annule « 18:00 fixe » (verdict T9 du 27/10, faussé par #09 qui écrase la moy
 ### VUES PAR CRÉNEAU (heure de Paris réelle de publication ; vues au 02/12 (#21-#37 rafraîchies ; vidéos d'avant le 05/11 = derniers chiffres connus) ; vidéos comptées à partir de J+2 ; à mettre à jour chaque jour)
 | Créneau | Vidéos (vues) | Nb | Médiane |
 |---|---|---|---|
-| 10:00 | #15 575, #16 408, #17 409, #18 522, #32 238, #36 218 ; #37 (199 à J+0,9, comptée le 03/12) | 6 | **409** (408,5) |
+| 10:00 | #15 575, #16 408, #17 409, #18 522, #32 238, #36 218, #37 199 ; #38 (comptée à partir du 04/12) | 7 | **408** |
 | 12:00 | #05 1078, #10 2112, #14 523, #19 385, #20 311, #21 313, #22 276, #23 290 | 8 | 349 |
 | 18:00 | #02 479, #03 443, #04 1484, #06 648, #07 995, #08 2071, #09 31 607, #11 537, #12 580, #13 492, #24 280, #25 409, #26 417, #27 277, #28 303, #29 229, #30 257, #31 273, #33 254, #34 166, #35 273 | 21 | **417** |
 | autres | #01 17:12 → 393 ; avant-série 13 h → 355, 21 h → 362, 22 h → 425 | 4 | 378 |
@@ -345,3 +345,11 @@ Version #38 « table du gardien + 2 pièces « ? » numérotées + « + » ; cho
 | 02/12 | #38 Les deux pièces | 10:00 | T38 faux indice en 1er commentaire | vues : … | j'aime : … | comm. : … | partages : … | à remplir le 03-04/12 |
 Prochain test après T38 : **T33 (« qui est coupable » à 3 suspects, format #08) avec #40** ; pour #39 : variante de hook (« forme question » : « 12 COUPS : COMBIEN DE SECONDES ? »).
 **Banque : après #38, il reste 3 énigmes (#39 l'horloge, #40 qui a ouvert la cellule, #41 le seau)** → Matthieu prévenu le 02/12 ; il faudra de nouvelles énigmes piège (vérifiées par script).
+48. (03/12, 07:45) Metricool n'a pas rafraîchi (chiffres identiques au 02/12 : #37 199 (2 j'aime, 1 comm.), #36 218, #35 273… ; #38 pas encore remontée) → aucun verdict nouveau : **T37 (légende courte) reste à confirmer**, **T38 (fausse piste en 1er commentaire) à confirmer** (pas de chiffres). Toujours ni temps moyen vu, ni % vu en entier, ni portée. #37 entre dans le tableau (J+2) : médianes 18 h **417** (21) ≈ 10 h **408** (7) (écart 2 % < 10 %) > 12 h 349 (8) → départage Metricool jeudi **10 h 1471** > 18 h 1378 > 12 h 1299 → **10:00** (exploitation ; programmé à 07:48).
+#39 L'HORLOGE DU DONJON programmée le 03/12 à 10:00 (uuid -1549032615046787450). Format standard (23,6 s, chrono 6 s, 8,5 Mo) ; horloge comtoise au centre (cadran à 6 h, balancier) entre le prisonnier enchaîné et le gardien ; au mot « 6 coups » 6 ronds numérotés s'allument un par un avec « DONG ! » + cloche grave ; au mot « 5 secondes » une accolade sous les 6 ronds + badge « 5 SECONDES » ; badge rouge « 12 COUPS = ? SECONDES » quand le gardien demande ; prisonnier « 10 ! » (piège), gardien « HA HA ! Tu es sûr ? » ; choix 10 / 11 / 12 SECONDES (dès 0,0 s, T23) ; réponse #38 2,6 s « Hier : 20 + 10 ! La 20 n'est pas une 10 ! » (pièces 20 « PAS UNE 10 » et 10 « LA 10 »). 1er comm. neutre « Le prisonnier a crié 10 sans réfléchir… Et toi : 10, 11 ou 12 secondes ? » (T38 en attente de verdict : on ne cumule pas deux tests de 1er commentaire).
+Hooks utilisés : #39 « 12 COUPS : / COMBIEN DE SECONDES ? / SINON, PRISON ! » (voix 0,0 s « Douze coups : combien de secondes ? Sinon, prison ! », 2,4 s, speed 1.05).
+**Test du jour : T39 — hook en forme de question chiffrée + enjeu** (proche de T20 abandonné, mais dans le donjon, voix normale et avec l'enjeu « SINON, PRISON ! » dit et écrit).
+Version #39 dans `outils/generateur/enigme39/` (video39.py dérivée de video38.py : clock(), dots(), badges(), answer_scene() avec les pièces 20 / 10 ; audio39.py avec les 6 « dong » ; voix.py : hook en speed 1.05).
+| 03/12 | #39 L'horloge du donjon | 10:00 | T39 hook question chiffrée + enjeu | vues : … | j'aime : … | comm. : … | partages : … | à remplir le 04-05/12 |
+Prochain test : **T33 (« qui est coupable » à 3 suspects, format #08) avec #40**.
+**Banque : après #39, il reste 2 énigmes (#40 qui a ouvert la cellule, #41 le seau)** → Matthieu prévenu le 03/12 ; il faut de nouvelles énigmes piège (vérifiées par script).

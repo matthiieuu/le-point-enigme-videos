@@ -1,6 +1,6 @@
 {
- "derniere_enigme_publiee": 38,
- "date_derniere_publication": "2026-12-02",
+ "derniere_enigme_publiee": 39,
+ "date_derniere_publication": "2026-12-03",
  "historique": [
   {
    "numero": 1,
@@ -358,6 +358,16 @@
    "test": "T38",
    "hook": "TROUVE LES 2 PIÈCES / ET IL EST LIBRE !",
    "metricool_uuid": "6523023786661069902"
+  },
+  {
+   "numero": 39,
+   "titre": "L'horloge du donjon",
+   "date": "2026-12-03",
+   "heure": "10:00 Europe/Paris",
+   "canal": "Metricool",
+   "test": "T39",
+   "hook": "12 COUPS : / COMBIEN DE SECONDES ? / SINON, PRISON !",
+   "metricool_uuid": "-1549032615046787450"
   }
  ]
 }
