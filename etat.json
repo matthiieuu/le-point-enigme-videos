@@ -1,6 +1,6 @@
 {
- "derniere_enigme_publiee": 39,
- "date_derniere_publication": "2026-12-03",
+ "derniere_enigme_publiee": 40,
+ "date_derniere_publication": "2026-12-04",
  "historique": [
   {
    "numero": 1,
@@ -368,6 +368,16 @@
    "test": "T39",
    "hook": "12 COUPS : / COMBIEN DE SECONDES ? / SINON, PRISON !",
    "metricool_uuid": "-1549032615046787450"
+  },
+  {
+   "numero": 40,
+   "titre": "Qui a ouvert la cellule ?",
+   "date": "2026-12-04",
+   "heure": "18:00 Europe/Paris",
+   "canal": "Metricool",
+   "test": "T33",
+   "hook": "QUI A OUVERT / LA CELLULE ? / UN INNOCENT / RISQUE LA PRISON !",
+   "metricool_uuid": "3483521288047839749"
   }
  ]
 }
