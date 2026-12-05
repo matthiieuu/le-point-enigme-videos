@@ -141,10 +141,10 @@ Annule « 18:00 fixe » (verdict T9 du 27/10, faussé par #09 qui écrase la moy
 - Exploitation : ensuite, le créneau atteignable à la meilleure médiane ; départage par getBestTimeToPostByNetwork du jour si les médianes sont à < 10 %.
 - La tâche quotidienne tourne désormais à **07:41** (au lieu de 10:54) pour que 10:00 soit atteignable.
 
-### VUES PAR CRÉNEAU (heure de Paris réelle de publication ; vues au 04/12 (#23-#38 rafraîchies ; vidéos d'avant le 05/11 = derniers chiffres connus) ; vidéos comptées à partir de J+2 ; à mettre à jour chaque jour)
+### VUES PAR CRÉNEAU (heure de Paris réelle de publication ; vues au 05/12 (Metricool non rafraîchi depuis le 04/12 ; #39 comptée ; vidéos d'avant le 05/11 = derniers chiffres connus) ; vidéos comptées à partir de J+2 ; à mettre à jour chaque jour)
 | Créneau | Vidéos (vues) | Nb | Médiane |
 |---|---|---|---|
-| 10:00 | #15 575, #16 408, #17 409, #18 522, #32 242, #36 225, #37 230, #38 76 ; #39 (comptée à partir du 05/12) | 8 | 325 |
+| 10:00 | #15 575, #16 408, #17 409, #18 522, #32 242, #36 225, #37 230, #38 76, #39 548 ; #41 (comptée à partir du 07/12) | 9 | 408 |
 | 12:00 | #05 1078, #10 2112, #14 523, #19 385, #20 311, #21 313, #22 276, #23 290 | 8 | 349 |
 | 18:00 | #02 479, #03 443, #04 1484, #06 648, #07 995, #08 2071, #09 31 607, #11 537, #12 580, #13 492, #24 280, #25 410, #26 418, #27 278, #28 305, #29 229, #30 257, #31 273, #33 254, #34 168, #35 277 ; #40 (comptée à partir du 06/12) | 21 | **418** |
 | autres | #01 17:12 → 393 ; avant-série 13 h → 355, 21 h → 362, 22 h → 425 | 4 | 378 |
@@ -359,6 +359,21 @@ Prochain test : **T33 (« qui est coupable » à 3 suspects, format #08) avec #4
 Hooks utilisés : #40 « QUI A OUVERT / LA CELLULE ? / UN INNOCENT / RISQUE LA PRISON ! » (forme question + enjeu reconduite depuis T39 ; voix 0,0 s « Qui a ouvert la cellule ? Un innocent risque la prison ! », 2,6 s, speed 1.12).
 **Test du jour : T33 — énigme « qui est coupable » à 3 suspects humains (format #08)**. Attention : la forme de hook T39 est reconduite en même temps (non encore confirmée) → comparer #40 surtout à #39.
 Version #40 dans `outils/generateur/enigme40/` (video40.py dérivée de video39.py : cell(), bulles persistantes, flèche d'accusation, answer_scene() avec les 12 coups ; audio40.py : pops des suspects, 12 tics ; voix.py : hook en speed 1.12).
-| 04/12 | #40 Qui a ouvert la cellule ? | 18:00 | T33 « qui est coupable » 3 suspects (+ hook question T39 reconduit) | vues : … | j'aime : … | comm. : … | partages : … | à remplir le 05-06/12 |
+| 04/12 | #40 Qui a ouvert la cellule ? | 18:00 | T33 « qui est coupable » 3 suspects (+ hook question T39 reconduit) | vues : … (absente de Metricool au 05/12 07:45) | j'aime : … | comm. : … | partages : … | à remplir le 06/12 |
 Prochain test : si T39 est confirmé → **T40 — objet animé et sonore lié aux nombres dès 0,0 s** (piste du constat #38/#39) ; sinon variante de hook « défi direct ».
 **Banque : après #40, il ne reste qu'UNE énigme (#41 le seau)** → Matthieu prévenu le 04/12 ; il faut de nouvelles énigmes piège (vérifiées par script) avant le 06/12.
+50. (05/12, 07:45) **Metricool n'a pas rafraîchi** depuis le 04/12 (#39 toujours 548 / 6 j'aime / 4 comm. ; #38 76 ; #37 230 ; #40 absente) → aucun verdict nouveau : **T39 (hook question chiffrée + enjeu) reste à confirmer, très prometteur** ; T33 (#40) à juger le 06/12 ; T37 reste à confirmer. Toujours ni temps moyen vu, ni % vu en entier, ni portée (champs vides). #39 entre dans le tableau (J+2) : médianes 18 h **418** (21) ≈ 10 h **408** (9) (écart 2,4 % < 10 %) > 12 h 349 (8) → départage Metricool samedi **10 h 852** > 12 h 815 > 18 h 709 → **10:00** (exploitation ; aucun autre créneau > +10 % ; programmé à 07:51).
+#41 LE SEAU DU PUITS programmée le 05/12 à **10:00** (uuid 1909087026155572940). 23,2 s, chrono 6 s, 8,1 Mo ; peson à cadran (0-12 kg, aiguille rouge, valeur « 10 KG » écrite) accroché à une chaîne au centre, seau en métal plein d'eau accroché dessous, entre le prisonnier enchaîné et le gardien ; badges qui RESTENT jusqu'à la fin du chrono : « PLEIN = 10 KG » (au mot « 10 »), « À MOITIÉ = 6 KG » (l'eau s'écoule sous nos yeux, l'aiguille descend à 6), puis au mot « vide » l'eau s'écoule entièrement, l'aiguille hésite, gros « ? » rouge sur le cadran + badge « VIDE = ? KG » ; prisonnier « 4 kilos ! » (piège), gardien « HA HA ! Tu es sûr ? » ; choix 4 / 2 / 5 KILOS dès 0,0 s (T23) ; chrono posé sur le cadran ; réponse #40 2,9 s « Hier : Nina ! Seul Hugo disait vrai. » (Léa / Hugo / Nina avec MENT / VRAI / MENT, cadre vert sur Nina, « C'EST NINA ! », « SEUL HUGO DIT VRAI »). 1er comm. neutre « Le prisonnier a crié 4 sans réfléchir… Et toi : 4, 2 ou 5 kilos ? 🪣 ». Réponse revérifiée par `verif_38_41.py` : 2 kg.
+Hooks utilisés : #41 « LE SEAU VIDE : / COMBIEN DE KILOS ? / SINON, PRISON ! » (forme T39 question chiffrée + enjeu reconduite ; voix 0,0 s « Le seau vide : combien de kilos ? Sinon, prison ! », 2,47 s, speed 1.08).
+**Test du jour : T40 — objet animé et sonore lié aux nombres dès 0,0 s** (piste du constat #38/#39) : à 0,0 s le seau tombe sur le peson (clang métallique + éclaboussure + « boing » du ressort, gouttes qui volent), l'aiguille rebondit sur 10 ; glouglou d'écoulement + rebond du ressort à chaque baisse d'eau. Attention : T39 (forme du hook) est reconduit en même temps → comparer surtout à #39 (même créneau 10 h).
+Version #41 dans `outils/generateur/enigme41/` (video41.py dérivée de video39.py : scale_bucket() (cadran, chaîne, anse, seau trapèze, eau ondulante, écoulement, éclaboussure), water_level(), kg_shown(), bounce(), answer_scene() avec les 3 suspects de #40 ; audio41.py : clang(), splash(), boing(), gurgle() ; voix.py : hook en speed 1.08).
+| 05/12 | #41 Le seau du puits | 10:00 | T40 objet animé et sonore dès 0,0 s (+ hook question T39 reconduit) | vues : … | j'aime : … | comm. : … | partages : … | à remplir le 07/12 |
+Prochain test : si T40 et T39 sont confirmés → **T41 — énigme « qui est coupable » n°2 (#45) comparée à #40** ou variante de hook ; sinon retour au hook « objet + enjeu » de #26.
+**Banque : #41 était la dernière** → banque #42-#45 ajoutée le 05/12 (ci-dessous). Matthieu prévenu.
+
+## Banque d'énigmes « piège » ajoutée le 05/12 (après #41 ; solutions vérifiées par `outils/verif_banque/verif_42_45.py`)
+- #42 L'ÂGE DE LA SŒUR — Paul a 6 ans, sa sœur a la moitié de son âge. Quand Paul aura 70 ans, quel âge aura-t-elle ? Choix 35 / 67 / 64 → **67** (l'écart de 3 ans reste ; piège : 35).
+- #43 LE PRIX DU MARCHAND — un objet à 100 € : le marchand monte le prix de 50 %, puis le baisse de 50 %. Nouveau prix ? Choix 100 / 75 / 125 € → **75 €** (150 − 75 ; piège : 100).
+- #44 LES DEUX ROBINETS — le robinet A remplit le tonneau en 3 h, le B en 6 h. Les deux ensemble ? Choix 4,5 / 2 / 3 h → **2 h** (1/3 + 1/6 = 1/2 par heure ; piège : 4,5 h, la moyenne).
+- #45 QUI A VOLÉ LA CLÉ ? (format « coupable ») — Léa : « C'est Hugo. » Hugo : « C'est Nina. » Nina : « Ce n'est pas moi. » UN SEUL MENT. Choix LÉA / HUGO / NINA → **HUGO** (seul Hugo ment ; piège : Nina, accusée).
+

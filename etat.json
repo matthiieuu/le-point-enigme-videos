@@ -1,6 +1,6 @@
 {
- "derniere_enigme_publiee": 40,
- "date_derniere_publication": "2026-12-04",
+ "derniere_enigme_publiee": 41,
+ "date_derniere_publication": "2026-12-05",
  "historique": [
   {
    "numero": 1,
@@ -378,6 +378,16 @@
    "test": "T33",
    "hook": "QUI A OUVERT / LA CELLULE ? / UN INNOCENT / RISQUE LA PRISON !",
    "metricool_uuid": "3483521288047839749"
+  },
+  {
+   "numero": 41,
+   "titre": "Le seau du puits",
+   "date": "2026-12-05",
+   "heure": "10:00 Europe/Paris",
+   "canal": "Metricool",
+   "test": "T40",
+   "metricool_uuid": "1909087026155572940",
+   "hook": "LE SEAU VIDE : / COMBIEN DE KILOS ? / SINON, PRISON !"
   }
  ]
 }
