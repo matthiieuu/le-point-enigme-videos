@@ -1,0 +1,10 @@
+[
+["narr", "Le seau vide : combien de kilos ? Sinon, prison !"],
+["narr", "Plein d'eau, le seau pèse dix kilos."],
+["narr", "À moitié plein, il pèse six kilos."],
+["gardien", "Et le seau vide, combien de kilos ?"],
+[["prisonnier", "Quatre !"], ["gardien", "Ha ha ! Tu es sûr ?"]],
+["narr", "Quatre, deux, ou cinq kilos ?"],
+["narr", "Écris ta réponse en commentaire !"],
+["narr", "Hier : Nina ! Seul Hugo disait vrai."]
+]
