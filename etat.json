@@ -1,6 +1,6 @@
 {
- "derniere_enigme_publiee": 41,
- "date_derniere_publication": "2026-12-05",
+ "derniere_enigme_publiee": 42,
+ "date_derniere_publication": "2026-12-06",
  "historique": [
   {
    "numero": 1,
@@ -388,6 +388,15 @@
    "test": "T40",
    "metricool_uuid": "1909087026155572940",
    "hook": "LE SEAU VIDE : / COMBIEN DE KILOS ? / SINON, PRISON !"
+  },
+  {
+   "numero": 42,
+   "titre": "L'âge de la sœur",
+   "date": "2026-12-06",
+   "heure": "10:00 Europe/Paris",
+   "canal": "Metricool",
+   "test": "T41",
+   "uuid": "-4907830658939663971"
   }
  ]
 }
