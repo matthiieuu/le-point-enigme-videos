@@ -1,0 +1,11 @@
+[
+["narr", "Cent euros : quel prix à la fin ? Sinon, prison !"],
+["narr", "Ce vase coûte cent euros."],
+["narr", "Le gardien monte le prix de cinquante pour cent."],
+["narr", "Puis il le baisse de cinquante pour cent."],
+["gardien", "Quel est le nouveau prix ?"],
+[["prisonnier", "Cent euros !"], ["gardien", "Ha ha ! Tu es sûr ?"]],
+["narr", "Cent, soixante-quinze, ou cent vingt-cinq euros ?"],
+["narr", "Écris ta réponse en commentaire !"],
+["narr", "Hier : soixante-sept ans ! Sa sœur a toujours trois ans de moins."]
+]
