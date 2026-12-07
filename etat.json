@@ -1,6 +1,6 @@
 {
- "derniere_enigme_publiee": 42,
- "date_derniere_publication": "2026-12-06",
+ "derniere_enigme_publiee": 43,
+ "date_derniere_publication": "2026-12-07",
  "historique": [
   {
    "numero": 1,
@@ -397,6 +397,15 @@
    "canal": "Metricool",
    "test": "T41",
    "uuid": "-4907830658939663971"
+  },
+  {
+   "numero": 43,
+   "titre": "Le prix du vase",
+   "date": "2026-12-07",
+   "heure": "18:00 Europe/Paris",
+   "canal": "Metricool",
+   "test": "T42",
+   "uuid": "-601931907108221489"
   }
  ]
 }
