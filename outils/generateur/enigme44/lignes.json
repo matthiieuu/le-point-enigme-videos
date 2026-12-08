@@ -1,0 +1,11 @@
+[
+["narr", "Deux robinets : combien d'heures ? Sinon, prison !"],
+["narr", "Le robinet A remplit le tonneau en trois heures."],
+["narr", "Le robinet B le remplit en six heures."],
+["narr", "On ouvre les deux en même temps."],
+["gardien", "Plein en combien d'heures ?"],
+[["prisonnier", "Quatre heures trente !"], ["gardien", "Ha ha ! Tu es sûr ?"]],
+["narr", "Quatre heures trente, deux heures, ou trois heures ?"],
+["narr", "Écris ta réponse en commentaire !"],
+["narr", "Hier : soixante-quinze euros ! Cent cinquante, moins la moitié."]
+]
