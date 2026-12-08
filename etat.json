@@ -1,6 +1,6 @@
 {
- "derniere_enigme_publiee": 43,
- "date_derniere_publication": "2026-12-07",
+ "derniere_enigme_publiee": 44,
+ "date_derniere_publication": "2026-12-08",
  "historique": [
   {
    "numero": 1,
@@ -38,7 +38,7 @@
    "heure": "12:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T4",
-   "metricool_uuid": "5489675182143786928"
+   "uuid": "5489675182143786928"
   },
   {
    "numero": 6,
@@ -47,7 +47,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T5",
-   "metricool_uuid": "7450727807030413448"
+   "uuid": "7450727807030413448"
   },
   {
    "numero": 7,
@@ -56,7 +56,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T6",
-   "metricool_uuid": "-1911454973395908855"
+   "uuid": "-1911454973395908855"
   },
   {
    "numero": 8,
@@ -65,7 +65,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T8",
-   "metricool_uuid": "1242968004614769562"
+   "uuid": "1242968004614769562"
   },
   {
    "numero": 9,
@@ -74,7 +74,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T7",
-   "metricool_uuid": "-1484186091125782115"
+   "uuid": "-1484186091125782115"
   },
   {
    "numero": 10,
@@ -83,7 +83,7 @@
    "heure": "12:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T9",
-   "metricool_uuid": "-2884173127808695063"
+   "uuid": "-2884173127808695063"
   },
   {
    "numero": 11,
@@ -92,7 +92,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T10",
-   "metricool_uuid": "-4255865263152018771"
+   "uuid": "-4255865263152018771"
   },
   {
    "numero": 12,
@@ -102,7 +102,7 @@
    "canal": "Metricool",
    "test": "T11 + HOOK",
    "hook": "LA RÉPONSE ÉVIDENTE EST FAUSSE",
-   "metricool_uuid": "7955222404937173243"
+   "uuid": "7955222404937173243"
   },
   {
    "numero": 13,
@@ -111,7 +111,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T12",
-   "metricool_uuid": "-6489360672879132186"
+   "uuid": "-6489360672879132186"
   },
   {
    "numero": 14,
@@ -120,7 +120,7 @@
    "heure": "12:00 Europe/Paris",
    "canal": "Metricool",
    "test": "heure 12:00 (exploration)",
-   "metricool_uuid": "5195311582848830116"
+   "uuid": "5195311582848830116"
   },
   {
    "numero": 15,
@@ -130,7 +130,7 @@
    "canal": "Metricool",
    "test": "T13 (2 choix) + heure 10:00 (exploration)",
    "hook": "LE BON TEMPS LE LIBÈRE",
-   "metricool_uuid": "-2276314877790761025"
+   "uuid": "-2276314877790761025"
   },
   {
    "numero": 16,
@@ -140,7 +140,7 @@
    "canal": "Metricool",
    "test": "T14 (couverture = hook, videoCoverMilliseconds 300) + heure 10:00 (exploration)",
    "hook": "LA BONNE PLACE LE LIBÈRE",
-   "metricool_uuid": "3342985905562140810"
+   "uuid": "3342985905562140810"
   },
   {
    "numero": 17,
@@ -149,7 +149,7 @@
    "heure": "10:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T15",
-   "metricool_uuid": "-4609940057057312296"
+   "uuid": "-4609940057057312296"
   },
   {
    "numero": 18,
@@ -158,7 +158,7 @@
    "heure": "10:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T16",
-   "metricool_uuid": "-3451129133262945087"
+   "uuid": "-3451129133262945087"
   },
   {
    "numero": 19,
@@ -168,7 +168,7 @@
    "canal": "Metricool",
    "test": "T17 (piège moins connu) + heure 12:00 (exploitation)",
    "hook": "3 PILULES ET IL EST LIBRE",
-   "metricool_uuid": "130296747893933469"
+   "uuid": "130296747893933469"
   },
   {
    "numero": 20,
@@ -177,7 +177,7 @@
    "heure": "12:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T18",
-   "metricool_uuid": "-1478668987657533545"
+   "uuid": "-1478668987657533545"
   },
   {
    "numero": 21,
@@ -187,7 +187,7 @@
    "canal": "Metricool",
    "test": "T19 (décor hors cachot) + T18 conservé (en attente)",
    "hook": "100 SOURIS VONT RUINER SA FERME",
-   "metricool_uuid": "6715971071289149220"
+   "uuid": "6715971071289149220"
   },
   {
    "numero": 22,
@@ -197,7 +197,7 @@
    "canal": "Metricool",
    "test": "T20 (hook = question directe à l'écran dès 0,0 s) + T18/T19 conservés (en attente)",
    "hook": "1, 2 OU 3 MINUTES ? / IL EST LIBRE S'IL TROUVE",
-   "metricool_uuid": "1833200795744095771"
+   "uuid": "1833200795744095771"
   },
   {
    "numero": 23,
@@ -207,7 +207,7 @@
    "canal": "Metricool",
    "test": "T21 (personnage enfant « le petit » au centre au lieu du prisonnier) + T18/T19/T20 conservés (en attente)",
    "hook": "10, 9 OU 5 MINUTES ? / SINON, IL EST VIRÉ !",
-   "metricool_uuid": "-1365664694049812518"
+   "uuid": "-1365664694049812518"
   },
   {
    "numero": 24,
@@ -217,7 +217,7 @@
    "canal": "Metricool",
    "test": "T22 (réponse d'hier : la réponse piège « 10 minutes » barrée en rouge) + T21 conservé (en attente) ; T18/T19/T20 abandonnés (voix 0.92, donjon, hook constat d'enjeu)",
    "hook": "COMPTE SES POTEAUX / OU IL EST VIRÉ !",
-   "metricool_uuid": "-1266151071824261544"
+   "uuid": "-1266151071824261544"
   },
   {
    "numero": 25,
@@ -226,7 +226,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T23 (les 3 choix visibles dès 0,0 s sous le hook) + T21 (enfant) et T22 (réponse piège barrée) conservés en attente",
-   "metricool_uuid": "-7180177306231226330",
+   "uuid": "-7180177306231226330",
    "hook": "UNE MARCHE DE TROP / ET IL EST VIRÉ !"
   },
   {
@@ -236,7 +236,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T24",
-   "metricool_uuid": "3270097068352227966"
+   "uuid": "3270097068352227966"
   },
   {
    "numero": 27,
@@ -245,7 +245,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T25",
-   "metricool_uuid": "-3124654428275520551"
+   "uuid": "-3124654428275520551"
   },
   {
    "numero": 28,
@@ -254,7 +254,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T26",
-   "metricool_uuid": "-7354166737516015707"
+   "uuid": "-7354166737516015707"
   },
   {
    "numero": 29,
@@ -263,7 +263,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T27",
-   "metricool_uuid": "4671924080699983388"
+   "uuid": "4671924080699983388"
   },
   {
    "numero": 30,
@@ -272,7 +272,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T29",
-   "metricool_uuid": "-1964157306537095713"
+   "uuid": "-1964157306537095713"
   },
   {
    "numero": 31,
@@ -281,7 +281,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T30",
-   "metricool_uuid": "-7497205589519613398"
+   "uuid": "-7497205589519613398"
   },
   {
    "numero": 32,
@@ -290,7 +290,7 @@
    "heure": "10:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T31",
-   "metricool_uuid": "-3563012430753545653"
+   "uuid": "-3563012430753545653"
   },
   {
    "numero": 33,
@@ -299,7 +299,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T32",
-   "metricool_uuid": "5005912106471804582"
+   "uuid": "5005912106471804582"
   },
   {
    "numero": 34,
@@ -308,7 +308,7 @@
    "heure": "18:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T34",
-   "metricool_uuid": "-4573750448542691958"
+   "uuid": "-4573750448542691958"
   },
   {
    "numero": 35,
@@ -318,7 +318,7 @@
    "canal": "Metricool",
    "test": "T35",
    "hook": "2 BILLES BLEUES / ET IL EST LIBRE !",
-   "metricool_uuid": "6699147685952571454"
+   "uuid": "6699147685952571454"
   },
   {
    "numero": 36,
@@ -328,7 +328,7 @@
    "canal": "Metricool",
    "test": "T36",
    "hook": "LA BONNE VITESSE / ET IL EST LIBRE !",
-   "metricool_uuid": "-8822694869655140173"
+   "uuid": "-8822694869655140173"
   },
   {
    "numero": 37,
@@ -337,7 +337,7 @@
    "heure": "10:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T37",
-   "metricool_uuid": "-3572077849960430395",
+   "uuid": "-3572077849960430395",
    "echec_27_11": {
     "uuid": "4034731843272984897",
     "erreur": "You have reached your Metricool account limit."
@@ -357,7 +357,7 @@
    "canal": "Metricool",
    "test": "T38",
    "hook": "TROUVE LES 2 PIÈCES / ET IL EST LIBRE !",
-   "metricool_uuid": "6523023786661069902"
+   "uuid": "6523023786661069902"
   },
   {
    "numero": 39,
@@ -367,7 +367,7 @@
    "canal": "Metricool",
    "test": "T39",
    "hook": "12 COUPS : / COMBIEN DE SECONDES ? / SINON, PRISON !",
-   "metricool_uuid": "-1549032615046787450"
+   "uuid": "-1549032615046787450"
   },
   {
    "numero": 40,
@@ -377,7 +377,7 @@
    "canal": "Metricool",
    "test": "T33",
    "hook": "QUI A OUVERT / LA CELLULE ? / UN INNOCENT / RISQUE LA PRISON !",
-   "metricool_uuid": "3483521288047839749"
+   "uuid": "3483521288047839749"
   },
   {
    "numero": 41,
@@ -386,7 +386,7 @@
    "heure": "10:00 Europe/Paris",
    "canal": "Metricool",
    "test": "T40",
-   "metricool_uuid": "1909087026155572940",
+   "uuid": "1909087026155572940",
    "hook": "LE SEAU VIDE : / COMBIEN DE KILOS ? / SINON, PRISON !"
   },
   {
@@ -406,6 +406,15 @@
    "canal": "Metricool",
    "test": "T42",
    "uuid": "-601931907108221489"
+  },
+  {
+   "numero": 44,
+   "titre": "Les deux robinets",
+   "date": "2026-12-08",
+   "heure": "18:00 Europe/Paris",
+   "canal": "Metricool",
+   "test": "T43",
+   "uuid": "2331419050573710537"
   }
  ]
 }
