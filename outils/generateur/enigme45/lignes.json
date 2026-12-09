@@ -1,0 +1,11 @@
+[
+["narr", "Il a six secondes : combien de tas ? Sinon, prison !"],
+["narr", "Le gardien a trois tas de foin."],
+["narr", "Le prisonnier en a cinq."],
+["narr", "Ils mettent tout le foin au même endroit."],
+["gardien", "Ça fait combien de tas ?"],
+[["prisonnier", "Huit !"], ["gardien", "Ha ha ! Tu es sûr ?"]],
+["narr", "Huit tas, un tas, ou deux tas ?"],
+["narr", "Écris ta réponse en commentaire !"],
+["narr", "Hier : deux heures ! En une heure, la moitié du tonneau."]
+]
