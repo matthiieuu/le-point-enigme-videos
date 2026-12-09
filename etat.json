@@ -1,6 +1,6 @@
 {
- "derniere_enigme_publiee": 44,
- "date_derniere_publication": "2026-12-08",
+ "derniere_enigme_publiee": 45,
+ "date_derniere_publication": "2026-12-09",
  "historique": [
   {
    "numero": 1,
@@ -415,6 +415,16 @@
    "canal": "Metricool",
    "test": "T43",
    "uuid": "2331419050573710537"
+  },
+  {
+   "numero": 45,
+   "titre": "Les tas de foin",
+   "date": "2026-12-09",
+   "heure": "18:00 Europe/Paris",
+   "canal": "Metricool",
+   "test": "T44",
+   "uuid": "-1286735506750553437",
+   "banque": "#46 du 08/12 (#45 « qui a volé la clé ? » passée)"
   }
  ]
 }
