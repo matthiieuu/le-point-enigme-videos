@@ -1,6 +1,6 @@
 {
- "derniere_enigme_publiee": 45,
- "date_derniere_publication": "2026-12-09",
+ "derniere_enigme_publiee": 46,
+ "date_derniere_publication": "2026-12-10",
  "historique": [
   {
    "numero": 1,
@@ -425,6 +425,16 @@
    "test": "T44",
    "uuid": "-1286735506750553437",
    "banque": "#46 du 08/12 (#45 « qui a volé la clé ? » passée)"
+  },
+  {
+   "numero": 46,
+   "titre": "Le poisson du gardien",
+   "date": "2026-12-10",
+   "heure": "18:00 Europe/Paris",
+   "canal": "Metricool",
+   "test": "T45",
+   "uuid": "-2854918332141977280",
+   "banque": "#47 du 08/12"
   }
  ]
 }
