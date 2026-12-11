@@ -1,0 +1,12 @@
+[
+["narr", "Six secondes : combien de canards ? Sinon, prison !"],
+["narr", "Des canards marchent en file."],
+["narr", "Un canard a deux canards devant lui."],
+["narr", "Un canard a deux canards derrière lui."],
+["narr", "Et un canard est au milieu."],
+["gardien", "Combien de canards, au minimum ?"],
+[["prisonnier", "Cinq !"], ["gardien", "Ha ha ! Tu es sûr ?"]],
+["narr", "Cinq, trois, ou sept canards ?"],
+["narr", "Écris ta réponse en commentaire !"],
+["narr", "Hier : deux kilos ! La moitié du poisson pèse un kilo."]
+]
