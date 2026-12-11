@@ -1,6 +1,6 @@
 {
- "derniere_enigme_publiee": 46,
- "date_derniere_publication": "2026-12-10",
+ "derniere_enigme_publiee": 47,
+ "date_derniere_publication": "2026-12-11",
  "historique": [
   {
    "numero": 1,
@@ -435,6 +435,16 @@
    "test": "T45",
    "uuid": "-2854918332141977280",
    "banque": "#47 du 08/12"
+  },
+  {
+   "numero": 47,
+   "titre": "Les canards en file",
+   "date": "2026-12-11",
+   "heure": "12:00 Europe/Paris",
+   "canal": "Metricool",
+   "test": "T46",
+   "uuid": "-8517923350798972211",
+   "banque": "#48 du 08/12"
   }
  ]
 }
