@@ -1,0 +1,11 @@
+[
+["narr", "Deux soldes : le prix final ? Sinon, prison !"],
+["narr", "Ce manteau coûte cent euros."],
+["narr", "On baisse le prix de vingt pour cent."],
+["narr", "Puis encore de vingt pour cent."],
+["gardien", "Quel est le prix final ?"],
+[["prisonnier", "Soixante euros !"], ["gardien", "Ha ha ! Tu es sûr ?"]],
+["narr", "Soixante, soixante-quatre, ou quatre-vingts euros ?"],
+["narr", "Écris ta réponse en commentaire !"],
+["narr", "Hier : trois canards ! Le dernier a deux canards devant lui."]
+]
