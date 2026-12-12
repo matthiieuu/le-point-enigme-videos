@@ -1,6 +1,6 @@
 {
- "derniere_enigme_publiee": 47,
- "date_derniere_publication": "2026-12-11",
+ "derniere_enigme_publiee": 48,
+ "date_derniere_publication": "2026-12-12",
  "historique": [
   {
    "numero": 1,
@@ -445,6 +445,16 @@
    "test": "T46",
    "uuid": "-8517923350798972211",
    "banque": "#48 du 08/12"
+  },
+  {
+   "numero": 48,
+   "titre": "Les deux soldes",
+   "date": "2026-12-12",
+   "heure": "12:00 Europe/Paris",
+   "canal": "Metricool",
+   "test": "T47",
+   "uuid": "6405562653551447351",
+   "banque": "#49 du 08/12 (dernière)"
   }
  ]
 }

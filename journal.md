@@ -141,12 +141,12 @@ Annule « 18:00 fixe » (verdict T9 du 27/10, faussé par #09 qui écrase la moy
 - Exploitation : ensuite, le créneau atteignable à la meilleure médiane ; départage par getBestTimeToPostByNetwork du jour si les médianes sont à < 10 %.
 - La tâche quotidienne tourne désormais à **07:41** (au lieu de 10:54) pour que 10:00 soit atteignable.
 
-### VUES PAR CRÉNEAU (heure de Paris réelle de publication ; vues au 11/12 (#44 comptée ; #45 à compter à partir du 12/12 ; vidéos d'avant le 19/11 = derniers chiffres connus) ; vidéos comptées à partir de J+2 ; à mettre à jour chaque jour)
+### VUES PAR CRÉNEAU (heure de Paris réelle de publication ; vues au 12/12 (#45 comptée ; #46 à compter à partir du 13/12 ; vidéos d'avant le 19/11 = derniers chiffres connus) ; vidéos comptées à partir de J+2 ; à mettre à jour chaque jour)
 | Créneau | Vidéos (vues) | Nb | Médiane |
 |---|---|---|---|
-| 10:00 | #15 575, #16 408, #17 409, #18 522, #32 243, #36 225, #37 233, #38 84, #39 712, #41 12, #42 0 | 11 | 243 |
+| 10:00 | #15 575, #16 408, #17 409, #18 522, #32 243, #36 225, #37 233, #38 84, #39 713, #41 12, #42 0 | 11 | 243 |
 | 12:00 | #05 1078, #10 2112, #14 523, #19 385, #20 311, #21 313, #22 276, #23 290 | 8 | **349** |
-| 18:00 | #02 479, #03 443, #04 1484, #06 648, #07 995, #08 2071, #09 31 607, #11 537, #12 580, #13 492, #24 280, #25 410, #26 418, #27 278, #28 308, #29 232, #30 260, #31 273, #33 257, #34 169, #35 277, #40 229, #43 0, #44 0 | 24 | **359** |
+| 18:00 | #02 479, #03 443, #04 1484, #06 648, #07 995, #08 2071, #09 31 607, #11 537, #12 580, #13 492, #24 280, #25 410, #26 418, #27 278, #28 308, #29 232, #30 260, #31 273, #33 257, #34 169, #35 277, #40 229, #43 0, #44 0, #45 1 | 25 | 308 |
 | autres | #01 17:12 → 393 ; avant-série 13 h → 355, 21 h → 362, 22 h → 425 | 4 | 378 |
 Lecture : à contenu comparable, 12 h fait ~2,4× la médiane de 18 h (mais seulement 2 vidéos, dont #10 qui est un piège) → 12 h et 10 h à explorer en priorité. Le contenu « piège » reste le 1er levier (#09).
 Plan : 29/10 #14 → 12:00 (fait) ; puis 10:00 pour les 3 suivantes (#15-#17) ; ensuite exploitation. Note : raw.githubusercontent.com peut garder un 404 en cache juste après le push → utiliser l'URL avec le SHA du commit au lieu de « main ».
@@ -405,7 +405,7 @@ Médianes inchangées (aucune nouvelle vidéo comptable : #43 à J+1,6 sans chif
 Hooks utilisés : #45 « IL A 6 SECONDES : / COMBIEN DE TAS ? / SINON, PRISON ! » (voix 0,0 s « Il a six secondes : combien de tas ? Sinon, prison ! », 2,5 s, speed 1.12).
 **Test du jour : T44 — hook avec le personnage sous pression de temps** (« IL A 6 SECONDES : … » au lieu de nommer l'objet « 2 ROBINETS : … ») ; T42 et T43 reconduits en attendant leur verdict.
 Version #45 dans `outils/generateur/enigme45/` (video45.py dérivée de video44.py : hay_img(), hay_pos(), hay() (regroupement + nuage « ? »), barrel() paramétré (G['lv'], G['flow']) pour la réponse #44 ; audio45.py : rustle(), pops, whoosh + « pouf » ; voix.py inchangé).
-| 09/12 | #45 Les tas de foin | 18:00 | T44 hook « IL A 6 SECONDES » (+ T39 gardé, T42/T43 reconduits) | vues : … | j'aime : … | comm. : … | partages : … | **à confirmer** (11/12 : #45 toujours absente de Metricool à J+1,6) → T44 reconduit ; re-juger le 12/12 |
+| 09/12 | #45 Les tas de foin | 18:00 | T44 hook « IL A 6 SECONDES » (+ T39 gardé, T42/T43 reconduits) | vues : **1 (J+2,6)** | j'aime : 0 | comm. : 0 | partages : 0 | **abandonné** (T44 hook « IL A 6 SECONDES », 12/12) : 1 vue (moy. #42-#44 : 0) et 0 interaction → aucun gain ; retour à la forme T39 (« objet : question ? SINON, PRISON ! »). Non mesurable tant que la diffusion du compte reste bloquée |
 Prochain test : T45 — légende TikTok qui commence par la question chiffrée (« 3 tas + 5 tas = combien de tas ? ») au lieu de « Énigme #N : … », ou retour au hook objet si T44 ne fait pas mieux.
 **Banque : après #45, il reste 3 énigmes (#47 le poisson, #48 les canards, #49 les deux soldes ; #45 « coupable » mise de côté)** → Matthieu prévenu le 09/12 ; il faudra de nouvelles énigmes piège numériques (vérifiées par script).
 Prochain test : T44 — variante de hook T39 avec le personnage (« IL A 6 SECONDES : … »).
@@ -417,7 +417,7 @@ Prochain test : T44 — variante de hook T39 avec le personnage (« IL A 6 SECON
 Hooks utilisés : #46 « 6 SECONDES : / LE POISSON PÈSE ? / SINON, PRISON ! » (forme T44 reconduite ; voix 0,0 s « Six secondes : le poisson pèse combien ? Sinon, prison ! », 2,57 s, speed 1.18).
 **Test du jour : T45 — légende TikTok qui commence par la question chiffrée** (« Un poisson pèse 1 kilo plus la moitié de son poids : il pèse combien, 1 kilo et demi, 2 kilos ou 3 kilos ? Énigme #46 : … ») au lieu de « Énigme #N : … ». T44 (hook « 6 SECONDES ») reconduit en attendant son verdict. Tant que la diffusion du compte reste à ~0, aucun test n'est mesurable.
 Version #46 dans `outils/generateur/enigme46/` (video46.py dérivée de video45.py : fish_img() (+ demi-poisson), swing_ang(), fish_scene() (chaîne, crochet, étiquette, équation), answer_scene() avec le gros tas de foin ; audio46.py : creak, splash, clang du poids, rustle, sans orage ni pluie, nappe continue ; voix.py : hook en speed 1.18).
-| 10/12 | #46 Le poisson du gardien | 18:00 | T45 légende qui commence par la question chiffrée (+ T39 gardé, T44 reconduit) | vues : … | j'aime : … | comm. : … | partages : … | à remplir le 12/12 (absente de Metricool au 11/12) |
+| 10/12 | #46 Le poisson du gardien | 18:00 | T45 légende qui commence par la question chiffrée (+ T39 gardé, T44 reconduit) | vues : **1 (J+1,6)** | j'aime : 0 | comm. : 0 | partages : 0 | **à confirmer / non mesurable** (12/12) : 1 vue ; T45 reconduit sur #48 |
 Prochain test : T46 — variante de hook (retour à la forme T39 « objet : question ? SINON, PRISON ! » si T44 ne fait pas mieux), ou 1er commentaire épinglé par Matthieu.
 **Banque : après #46, il reste 2 énigmes (#48 les canards, #49 les deux soldes)** → Matthieu prévenu le 10/12 ; il faut de nouvelles énigmes piège numériques (vérifiées par script).
 
@@ -428,8 +428,19 @@ Prochain test : T46 — variante de hook (retour à la forme T39 « objet : ques
 Hooks utilisés : #47 « 6 SECONDES : / COMBIEN DE CANARDS ? / SINON, PRISON ! » (forme T44 reconduite ; voix 0,0 s « Six secondes : combien de canards ? Sinon, prison ! », 2,37 s, speed 1.18).
 **Test du jour : T46 — animaux mignons animés au centre** (canards qui se dandinent + coin-coin sonore au hook, à « en file » et à « au milieu ») ; T44 et T45 reconduits en attendant leur verdict. Tant que les énigmes restent à ~0 vue, aucun test n'est mesurable.
 Version #47 dans `outils/generateur/enigme47/` (video47.py dérivée de video46.py : duck_img(), cloud(), duck_scene(), answer_scene() avec le poisson coupé en 2 ; audio47.py : quack() ; voix.py inchangé).
-| 11/12 | #47 Les canards en file | 12:00 | T46 canards animés au centre (+ T39 gardé, T44/T45 reconduits) | vues : … | j'aime : … | comm. : … | partages : … | à remplir le 13/12 |
+| 11/12 | #47 Les canards en file | 12:00 | T46 canards animés au centre (+ T39 gardé, T44/T45 reconduits) | vues : 1 (J+0,8) | j'aime : 0 | comm. : 0 | partages : 0 | à juger le 13/12 (12/12 : 1 vue à J+0,8) |
 **Banque : après #47, il reste 1 énigme (#49 les deux soldes ; #45 « coupable » mise de côté)** → Matthieu prévenu le 11/12 ; il faut de nouvelles énigmes piège numériques (vérifiées par script) avant le 13/12.
+
+57. (12/12, 07:45) Metricool : **#45 1 vue (J+2,6), #46 1 vue (J+1,6), #47 1 vue (J+0,8)**, toutes à 0 j'aime / 0 comm. ; #44 0, #43 0, #42 0, #41 12. **7 énigmes d'affilée à 0-12 vues depuis les 6 vidéos « #vct #valo #radiant » du 05/12** → la diffusion du compte reste bloquée, aucun test de contenu n'est mesurable. Matthieu prévenu une 4e fois (à vérifier dans l'appli TikTok : statut du compte / avertissements, visibilité des vidéos, suppression des vidéos Valorant si elles ne sont pas de lui). Aucun réglage modifié. Toujours ni temps moyen vu, ni % vu en entier, ni portée (champs vides).
+**Verdicts : T44 abandonné** (retour au hook T39) ; T45 non mesurable (reconduit) ; T46 à juger le 13/12 (pas d'animaux aujourd'hui).
+#45 entre dans le tableau (1 vue) : médianes 12 h **349** (8) > 18 h 308 (25) > 10 h 243 (11) → écart 13 % > 10 % → **12:00** (exploitation ; Metricool samedi 10 h 852 / 12 h 815 / 18 h 709, aucun autre créneau > +10 % ; programmé à 07:46).
+#48 LES DEUX SOLDES (énigme #49 de la banque du 08/12, dernière) programmée le 12/12 à **12:00** (uuid 6405562653551447351, média recopié sur static.metricool.com). 26,1 s, chrono 6 s, 6,3 Mo (crf 26) ; donjon, prisonnier enchaîné + gardien ; au centre un manteau bleu sur un cintre accroché à une tringle, qui se balance dès 0,0 s (grincement), grosse étiquette « 100 € » ; badges qui restent jusqu'au tampon : « PRIX : 100 € » (au mot « 100 », pièce + tchac), « 1. −20 % » + autocollant rouge « −20 % » sur l'étiquette, « 2. PUIS ENCORE −20 % » + 2e autocollant ; à la question l'étiquette devient « ? € » rouge + badge rouge « PRIX FINAL = ? » ; gardien « Le prix final ? », prisonnier « 60 euros ! » (piège), gardien « HA HA ! Tu es sûr ? » ; choix 60 / 64 / 80 EUROS dès 0,0 s (T23) ; réponse #47 3,2 s « Hier : 3 canards ! Le dernier a 2 canards devant lui. » (3 canards en file, « 3 CANARDS ! », flèche « DEVANT », « 2 DERRIÈRE » / « AU MILIEU » / « 2 DEVANT », « LE DERNIER : 2 DEVANT LUI ») + coin-coin. 1er comm. neutre « Le prisonnier a crié 60 € sans réfléchir… Et toi : 60, 64 ou 80 euros ? 🧥 ». Réponse revérifiée par `verif_46_49.py` : 64 €.
+Hooks utilisés : #48 « 2 SOLDES : / LE PRIX FINAL ? / SINON, PRISON ! » (forme T39 ; voix 0,0 s « Deux soldes : le prix final ? Sinon, prison ! », 2,05 s, speed 1.12).
+**Test du jour : T47 — légende avec 3 hashtags ciblés seulement** (« #enigme #cassetete #logique » au lieu de « #enigme #logique #cassetete #detective #pourtoi » : #pourtoi est générique et #detective hors sujet) ; T45 (légende qui commence par la question chiffrée) reconduit.
+Version #48 dans `outils/generateur/enigme48/` (video48.py dérivée de video47.py, 9 lignes au lieu de 10 : coat_img(), sticker(), coat_scene(), answer_scene() avec les 3 canards ; audio48.py : creak, coin + slap, pops, quack ; voix.py : hook speed 1.12).
+| 12/12 | #48 Les deux soldes | 12:00 | T47 légende 3 hashtags ciblés (+ T39/T23/T24 gardés, T45 reconduit) | vues : … | j'aime : … | comm. : … | partages : … | à remplir le 14/12 |
+Prochain test : T48 — variante de hook (ex. « IL CRIE 60 €… FAUX ? » : la réponse piège dite par le personnage dès 0,0 s, déjà testée en T27 → choisir plutôt une durée ≤ 20 s), à n'appliquer qu'une fois la diffusion rétablie.
+**Banque : #49 utilisée → banque du 08/12 épuisée** ; nouvelle banque #50-#53 ajoutée le 12/12 (ci-dessous, vérifiée par `outils/verif_banque/verif_50_53.py`). Matthieu prévenu.
 
 ## Banque d'énigmes « piège » ajoutée le 05/12 (après #41 ; solutions vérifiées par `outils/verif_banque/verif_42_45.py`)
 - #42 L'ÂGE DE LA SŒUR — Paul a 6 ans, sa sœur a la moitié de son âge. Quand Paul aura 70 ans, quel âge aura-t-elle ? Choix 35 / 67 / 64 → **67** (l'écart de 3 ans reste ; piège : 35).
@@ -442,3 +453,9 @@ Version #47 dans `outils/generateur/enigme47/` (video47.py dérivée de video46.
 - #47 LE POISSON DU GARDIEN — le poisson pèse 1 kg plus la moitié de son poids. Combien pèse-t-il ? Choix 1,5 / 2 / 3 kg → **2 kg** (piège : 1,5).
 - #48 LES CANARDS EN FILE — un canard a 2 canards devant lui, un canard a 2 canards derrière lui, un canard est au milieu. Combien de canards au minimum ? Choix 5 / 3 / 7 → **3** (piège : 5).
 - #49 LES DEUX SOLDES — un manteau à 100 € : −20 %, puis encore −20 %. Prix final ? Choix 60 / 64 / 80 € → **64 €** (piège : 60).
+
+## Banque d'énigmes « piège » ajoutée le 12/12 (après #48 ; solutions vérifiées par `outils/verif_banque/verif_50_53.py`)
+- #50 LES TARTINES — 3 tartines à griller des 2 côtés ; la poêle tient 2 tartines ; 1 face = 1 minute. Combien de minutes au minimum ? Choix 4 / 3 / 6 → **3** (on alterne les faces ; piège : 4).
+- #51 LES POIGNÉES DE MAIN — 4 personnes ; chacune serre la main de chaque autre une seule fois. Combien de poignées de main ? Choix 12 / 6 / 8 → **6** (piège : 12 = 4 × 3 compté deux fois).
+- #52 L'ÉCHELLE DU BATEAU — une échelle pend du bateau, 2 barreaux sous l'eau ; la marée monte de 30 cm par heure pendant 3 h (barreaux espacés de 30 cm). Combien de barreaux sous l'eau ? Choix 5 / 2 / 3 → **2** (le bateau flotte et monte avec l'eau ; piège : 5).
+- #53 LES CHATS DE LA SALLE — une salle carrée, un chat dans chaque coin ; chaque chat voit 3 chats. Combien de chats dans la salle ? Choix 16 / 4 / 12 → **4** (piège : 16).
